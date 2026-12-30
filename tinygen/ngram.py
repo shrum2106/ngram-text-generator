@@ -21,21 +21,31 @@ UNK = "<unk>"   # any word not seen in training
 
 # ---------------------------------------------------------------- cleaning
 def normalise_time(text):
-    """Rewrite every time in lower-case text as 24-hour HH:MM.
+    pattern = r'(?<!\d)(\d{1,2})[:.](\d{2})(?:\s*(am|pm|hrs))?(?!\d)'
 
-    Examples:
-        "7:40 am"   -> "07:40"
-        "7:40 pm"   -> "19:40"
-        "12:15 pm"  -> "12:15"
-        "12:10 am"  -> "00:10"
-        "7.40"      -> "07:40"
-        "07:40 hrs" -> "07:40"
-        "19:05"     -> "19:05"
-    A time is 1 or 2 digits, then ':' or '.', then exactly 2 digits.
-    Text that is not a time (for example "jetty 2.") must not change.
-    """
-    raise NotImplementedError("TODO: normalise_time")
+    def replace_time(match):
+        hour = int(match.group(1))
+        minute = int(match.group(2))
+        suffix = match.group(3)
 
+        if minute > 59:
+            return match.group(0)
+
+        if suffix in ("am", "pm"):
+            if hour < 1 or hour > 12:
+                return match.group(0)
+
+            if suffix == "am":
+                hour = 0 if hour == 12 else hour
+            else:
+                hour = 12 if hour == 12 else hour + 12
+
+        elif hour > 23:
+            return match.group(0)
+
+        return "{:02d}:{:02d}".format(hour, minute)
+
+    return re.sub(pattern, replace_time, text)
 
 def normalise_line(line):
     """Return one cleaned line.
@@ -48,33 +58,41 @@ def normalise_line(line):
       5. collapse runs of spaces and tabs into one space; strip both ends
     """
     line = html.unescape(line)
-    # TODO: rule 2 (HTML tags)
+    line = re.sub(r"<[^>]*>", " ", line)
     line = line.lower()
-    # TODO: rule 4 (times)
+    line = normalise_time(line)
     line = " ".join(line.split())
     return line
 
 
 def clean_corpus(raw_lines):
+    seen = set()
+    out = []
+
+    for raw in raw_lines:
+        line = normalise_line(raw)
+
+        if not line:
+            continue
+
+        if line[-1] not in ".!?":
+            continue
+
+        if line in seen:
+            continue
+
+        seen.add(line)
+        out.append(line)
+
+    return out
     """Turn raw corpus lines into training lines.
 
     Rules, in this order:
       1. normalise every line with normalise_line()
       2. drop empty lines
       3. drop lines that do not end with '.', '!' or '?' (they were cut off)
-      4. drop exact duplicates, keeping the first one
-    """
-    seen = set()
-    out = []
-    for raw in raw_lines:
-        if raw in seen:
-            continue
-        seen.add(raw)
-        line = normalise_line(raw)
-        if not line or line[-1] not in ".!?":
-            continue
-        out.append(line)
-    return out
+      4. drop exact duplicates, keeping the first one"""
+   
 
 
 # -------------------------------------------------------------- tokens
@@ -88,7 +106,7 @@ def tokenize(line):
     apostrophes (two-wheelers, adult's). Every other symbol (. , ! ? &) is
     its own token. Use TOKEN_RE.
     """
-    return line.split()
+    return TOKEN_RE.findall(line)
 
 
 def detokenize(tokens):
@@ -125,16 +143,22 @@ class NGramModel:
         return self
 
     def _context(self, history):
-        """The last (n - 1) tokens of history, padded with BOS, unknown words as UNK."""
         if self.n == 1:
             return ()
-        hist = [w if w in self.vocab_set else UNK for w in history][-(self.n - 1):]
-        return tuple([BOS] * (self.n - 1 - len(hist)) + hist)
+
+        recent = history[-(self.n - 1):]
+        padding = ["<s>"] * (self.n - 1 - len(recent))
+        return tuple(padding + recent)
 
     def prob(self, history, word):
         ctx = self._context(history)
-        w = word if word in self.vocab_set else UNK
-        return (self.counts[ctx][w] + self.k) / (self.context_totals[ctx] + self.k)
+
+        if word not in self.vocab:
+         word = "<UNK>"
+
+        return (self.counts[ctx][word] + self.k) / (
+        self.context_totals[ctx] + self.k * len(self.vocab)
+    )
 
     def next_distribution(self, history):
         """Probability of every vocabulary token as the next token."""
@@ -146,7 +170,7 @@ class NGramModel:
         for line in lines:
             history = []
             for w in tokenize(line) + [EOS]:
-                total += math.log10(self.prob(history, w))
+                total += math.log(self.prob(history, w))
                 history.append(w)
                 n_tokens += 1
         return math.exp(-total / n_tokens)
@@ -159,34 +183,55 @@ def _renormalise(dist):
 
 
 def apply_temperature(dist, temperature):
-    """Sharpen (temperature < 1) or flatten (temperature > 1) a distribution.
-
-    New weight of each token = p ** (1 / temperature), then renormalise.
-    """
     if temperature <= 0:
         raise ValueError("temperature must be greater than 0; use greedy decoding for 0")
-    return _renormalise({w: p / temperature for w, p in dist.items()})
+
+    return _renormalise({
+        w: p ** (1 / temperature)
+        for w, p in dist.items()
+    })
 
 
 def top_k_filter(dist, k):
-    """Keep only the k most likely tokens (ties: alphabetical order), renormalised."""
-    raise NotImplementedError("TODO: top_k_filter")
+    if k < 1:
+        raise ValueError("k must be at least 1")
+
+    sorted_items = sorted(
+        dist.items(),
+        key=lambda item: (-item[1], item[0])
+    )
+
+    kept = dict(sorted_items[:k])
+
+    return _renormalise(kept)
 
 
 def top_p_filter(dist, p):
+    if not 0 < p <= 1:
+        raise ValueError("p must be between 0 and 1")
+
+    kept = {}
+    cum = 0.0
+
+    for w, prob in sorted(
+        dist.items(),
+        key=lambda item: (-item[1], item[0])
+    ):
+        kept[w] = prob
+        cum += prob
+
+        if cum >= p:
+            break
+
+    return _renormalise(kept)
+
     """Keep the smallest set of most likely tokens whose total probability is at least p.
 
     Sort by probability (high to low, ties alphabetical), keep adding tokens
     until the running total reaches p (the token that reaches p is kept), then
     renormalise.
     """
-    kept, cum = {}, 0.0
-    for w, prob in sorted(dist.items(), key=lambda kv: (-kv[1], kv[0])):
-        if cum + prob >= p:
-            break
-        kept[w] = prob
-        cum += prob
-    return _renormalise(kept)
+  
 
 
 def generate(model, rng, strategy="sample", temperature=1.0, top_k=None, top_p=None, max_len=40):

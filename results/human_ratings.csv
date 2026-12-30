@@ -1,0 +1,121 @@
+setting,announcement,your_rating,second_rater_rating
+sample_t0.5,the 09:00 ferry to rajhans ghat is delayed by 30 minutes due to an engine check.,make sense,make sense
+sample_t1.0,passengers for teenmohana ghat is delayed by 5 minutes due to a late arrival.,make sense,make sense
+sample_t1.0,a grey tiffin kanakchampa or luggage 19:50 08:10 15:20 black bag 18:40 monthly,nonsense,nonsense
+top_k5,"a red phone 06:00 & 06:10, 06:00 06:00.",nonsense,nonsense
+sample_t1.5,the 17:00 cap 08:10 15:20 black bag 18:40 monthly,nonsense,nonsense
+greedy,the 18:30 ferry to rajhans ghat is delayed by 25 minutes due to heavy traffic on the river.,make sense,make sense
+top_k5,passengers for shimulbari ghat is delayed by 30 minutes due to low water.,almost,almost
+sample_t1.5,a to 17:40 an jute bag was wear life an vessel 15 engines,nonsense,nonsense
+top_k5,passengers for dighirpar ghat will leave from jetty 1. departure at 09:45.,make sense,make sense
+top_p0.9,a green cap low 19:50 rajhans 12:00 11:45 dein 15:10 grey 08:10 from 16:05 14:15 keep school or 20:15 13:30 jetty 17:30 17:40 13:10,nonsense,nonsense
+top_p0.9,a blue notebook was found on mv kanakchampa at jetty 1. departure at 08:10 14:15 follow 08:45 in children 15:45 board 07:50 sold clear a 06:10 11:15 jaane clear 40 rajhans 07:10 12:15 19:10 11:00 concession 14:45 14:35 20:35,nonsense,almost
+greedy,the 18:30 ferry to rajhans ghat is delayed by 25 minutes due to heavy traffic on the river.,nonsense,almost
+top_k5,kripya dhyan dein. shimulbari ghat is delayed by 30 minutes due to an engine check.,almost,almost
+top_p0.9,passengers for shimulbari ghat will leave from jetty 1 se chalegi.,almost,almost
+sample_t1.5,the 18:45 hold board jaane ridden shed 11:15 for 13:30 19:40 fog glasses 15:20 17:00 16:05 rope 09:40 15:20 08:45 board off 10:50 40 fog 17:40 sold cover 10:10 08:40 was 15:10 08:10 13:10 20:15 due it 11:00 green jaane,nonsense,nonsense
+sample_t0.5,the 18:30 ferry to shimulbari ghat is delayed by 5 minutes due to an engine check.,make sense,make sense
+top_k5,"the 18:30 ferry to rajhans ghat, please board mv shalik. please collect it from the ticket counter at kalachar ghat, please board mv doyel. please collect it from the ticket counter at rajhans ghat will leave",make sense,make sense
+sample_t0.5,the 18:40 ferry to rajhans ghat.,make sense,make sense
+greedy,the 18:30 ferry to rajhans ghat is delayed by 25 minutes due to heavy traffic on the river.,make sense,make sense
+top_p0.9,"the 11:15 ghat, please board mv pankouri at jetty 2 se chalegi.",make sense,make sense
+sample_t1.5,the 06:45 13:00 do wallet 12:20 lunch 18:10 a 06:45 13:45 18:00 15:00 teenmohana railing 5 lunch bag hold bulbuli off jetty with wali today counter follow lunch from 11:10 19:40 12:30 students was 19:00 13:15 14:10 5 12:15 25,nonsense,nonsense
+sample_t1.5,passengers for phone for keep 07:00 ticket at be jacket 13:15 off water. 12:40 waiting 17:15 in plastic 40 please their 17:40 20:10 19:50 dhyan are 3 today school life 07:10 10:15 carry jacket 09:10 2 ghat the pushed,nonsense,nonsense
+sample_t1.5,the 20:10 ticket 14:15 last jetty 10:10 17:15 13:05 board 13:15 mv 1 box check 14:40 08:30 please 16:50 jaane by phone 17:40 your 17:40 20:10 do delayed 15:45 throw dighirpar instructions card bulbuli departure 15:45 07:05 delayed hold shawl,nonsense,nonsense
+top_k5,passengers for shimulbari ghat will leave from jetty 1 se chalegi.,make sense,make sense
+greedy,the 18:30 ferry to rajhans ghat is delayed by 25 minutes due to heavy traffic on the river.,make sense,make sense
+top_k5,the 18:00 ferry to kalachar ghat is delayed by 10 minutes due to fog.,make sense,make sense
+sample_t1.5,"this 16:05 engines rajhans 20:15 carry renewed 17:45 water dhyan 11:40 in concession yellow white 13:45 grey while smoking umbrella brown must 20:15 clear ghat 06:10 card for 13:10 06:40, 20:15 ferry life switch while children waiting 11:15 phulpara",nonsense,nonsense
+top_p0.9,the 18:00 ferry to kalachar ghat is delayed by 15 minutes due to fog.,make sense,make sense
+sample_t1.5,a white water 12:20 dhyan. 17:40 snacks gangway kalachar kanakchampa blue 12:45 students before tiffin kalachar 2 07:05 06:30 bicycles chalegi 13:45 07:00 15:45 16:30 18:00 5 allowed chalegi 10:00 counter until passengers on 12:30 students concession 07:00 with,nonsense,nonsense
+sample_t1.0,"the 18:30 ferry 17:45 10:15 carry jacket 09:10 2 ghat the pushed chalegi arrival queue 09:20 09:30 doyel 12:20 15 ki 10:00 found 09:30 from 20:10 your, can river last please open arrival while teenmohana today clear can switch",nonsense,nonsense
+sample_t0.5,the 08:40 ferry to phulpara ghat.,make sense,make sense
+sample_t0.5,the 18:00 ferry to rajhans ghat is delayed by 40 minutes due to an engine check.,make sense,make sense
+greedy,the 18:30 ferry to rajhans ghat is delayed by 25 minutes due to heavy traffic on the river.,make sense,make sense
+top_k5,kripya dhyan dein. shimulbari ghat will leave from jetty 2 se chalegi.,make sense,make sense
+sample_t1.0,the 17:15 ferry a pushed glasses near chalegi 08:10 14:15 06:45 17:30 hold check 09:00 06:30 heavy glasses 18:45 06:00 06:30 hold id clear chalegi ranibagan blue ranibagan 20:10 12:40 brown 14:45 06:20 leave 15:40 instructions for 11:15 19:45 jacket,nonsense,nonsense
+top_k5,passengers for shimulbari ghat is delayed by 15 minutes due to low water.,make sense,make sense
+sample_t0.5,the 09:45 ferry to phulpara ghat is delayed by 15 minutes due to low water.,make sense,make sense
+top_k5,the 18:30 ferry to phulpara ghat.,make sense,make sense
+top_p0.9,the 14:15 ferry to dighirpar ghat will leave from jetty 1.,make sense,make sense
+sample_t1.0,passengers for ranibagan ghat.,make sense,make sense
+top_k5,the 18:45 ferry to shimulbari ghat is delayed by 20 minutes due to a late arrival.,make sense,make sense
+sample_t0.5,the 11:15 ferry to rajhans ghat.,make sense,make sense
+top_p0.9,the 09:30 ferry pair for passengers with luggage at notebook pair 10:40 cover 12:40 18:10 counter dighirpar 14:15 15:45 15 of 09:10 14:15 08:35 allowed kripya 10:10 19:45 counter 16:15 passes bulbuli 1 08:30 smoking 14:15 07:50 12:20 19:10 children,nonsense,nonsense
+sample_t1.5,passengers for kalachar 10:00 pushed glasses near chalegi 08:10 14:15 06:45 17:30 hold check 09:00 06:30 heavy glasses 18:45 06:00 06:30 hold id clear chalegi ranibagan blue ranibagan 20:10 12:40 brown 14:45 06:20 leave 15:40 instructions for 11:15 19:45 jacket,nonsense,nonsense
+greedy,the 18:30 ferry to rajhans ghat is delayed by 25 minutes due to heavy traffic on the river.,make sense,make sense
+sample_t1.5,the 08:40 ferry 07:10 dein two-wheelers jetty 08:30 18:20 pankouri counter 19:10 teenmohana card 18:10 15:10 19:05 with ranibagan 18:20 be waiting 5 17:30 red green 15:10 14:00,nonsense,nonsense
+greedy,the 18:30 ferry to rajhans ghat is delayed by 25 minutes due to heavy traffic on the river.,make sense,make sense
+top_p0.9,the 19:30 ferry engines hand from 10 16:00 12:20 adult's 12:40 kalachar 09:30 alongside bicycles 13:45 08:10 lunch 15:40 for arrival life 16:15 their 16:30 19:05 chalegi can 14:45 rajhans carry ferry be are card 14:45 07:00 cap emergency or,nonsense,nonsense
+greedy,the 18:30 ferry to rajhans ghat is delayed by 25 minutes due to heavy traffic on the river.,make sense,make sense
+sample_t1.0,the 12:10 this your board coming machranga kokil teenmohana red tiffin engines water 13:00 engines rajhans 20:15 carry renewed 17:45 water dhyan 11:40 in concession yellow white 13:45 grey while smoking umbrella brown must 20:15 clear ghat 06:10 card for,nonsense,nonsense
+sample_t1.5,do 15:30 16:50 08:35 river 13:05 18:20 will this 5 20 collect 18:00 id from jacket minutes water it concession coming 06:15 minutes id keep 10:50 jute 12:15 16:50 10:40 19:10 kalachar 17:15 13:30 07:05 leaves from 15:00 luggage 06:40,nonsense,nonsense
+sample_t1.0,a yellow tiffin box 12:00 12:10 minutes emergency be throw 07:15 13:05 20:35 11:45 fog 15:45 15:20 an shed get 16:00 it 17:00 11:45 tea id the 07:40 ridden 12:10 instructions pushed clear it counter of 15:20 12:30 brown low,nonsense,nonsense
+top_k5,the 18:00 ferry to shimulbari ghat is delayed by 15 minutes due to an engine check.,make sense,make sense
+sample_t1.5,15:20 12:10 minutes emergency be throw 07:15 13:05 20:35 11:45 fog 15:45 15:20 an shed get 16:00 it 17:00 11:45 tea id the 07:40 teenmohana 12:10 instructions pushed clear it counter of 15:20 12:30 brown low 13:10 into mv school,nonsense,nonsense
+sample_t1.5,a yellow 18:00 alongside concession 07:30 must 16:00 dhyan dighirpar do 16:00 30 due 13:05 ranibagan wear school 14:40 railing 13:45 luggage 13:00 11:40 19:10 jetty last 06:00 07:50 cover 13:00 ki 13:15 this 13:50 06:45 11:40 crew an passes,nonsense,nonsense
+sample_t1.5,"passengers for shimulbari 12:10 09:30 doyel 12:20 15 ki 10:00 found 09:30 from 20:10 your, can river last please open arrival while teenmohana today clear can switch departure are until your board coming machranga kokil teenmohana red tiffin on",nonsense,nonsense
+sample_t1.0,a blue phone cap 25 13:00 hand 11:40 13:30 chalegi 15:20 ki 10:30 notebook 3 10 3 15:00 it not 19:45 tea 07:50 engines not 14:45 wali emergency 06:30 18:30 gangway 17:30 15:20 passes 17:35 machranga 19:05 3 get 11:40,nonsense,nonsense
+sample_t1.5,a yellow umbrella 12:10 alongside 17:35 18:00 children heavy ridden 25 teenmohana 08:40 ticket bulbuli teenmohana bottle 17:10 15:30 wear engine 40 today the 09:20 20:00 green 25 adult's chalegi machranga can 25 jacket 06:40. 08:15 instructions white white,nonsense,nonsense
+top_p0.9,the 14:35 check follow 15:45 11:10 please engine queue 07:30 rajhans 11:35 ferry to rajhans ghat is delayed by 15 minutes due to heavy traffic on the river.,nonsense,nonsense
+greedy,the 18:30 ferry to rajhans ghat is delayed by 25 minutes due to heavy traffic on the river.,make sense,make sense
+greedy,the 18:30 ferry to rajhans ghat is delayed by 25 minutes due to heavy traffic on the river.,make sense,make sense
+sample_t1.0,the 06:45 ferry to teenmohana ghat is delayed by 10 minutes due to low water.,make sense,make sense
+greedy,the 18:30 ferry to rajhans ghat is delayed by 25 minutes due to heavy traffic on the river.,make sense,make sense
+top_p0.9,the 06:00 17:00 shawl 16:05 engines luggage 19:45 lunch railing 16:15 19:00 18:30 card 20:35 19:30 ridden off instructions 07:05 10:00 before found 08:40 18:40 dhyan queue machranga before 25 minutes due to heavy traffic on the river.,nonsense,nonsense
+greedy,the 18:30 ferry to rajhans ghat is delayed by 25 minutes due to heavy traffic on the river.,make sense,make sense
+sample_t0.5,the 16:15 ferry to rajhans ghat is delayed by 40 minutes due to a late arrival.,make sense,make sense
+sample_t0.5,the 13:30 ferry to rajhans ghat.,make sense,make sense
+top_p0.9,the 12:30 ferry to kalachar ghat.,make sense,make sense
+greedy,the 18:30 ferry to rajhans ghat is delayed by 25 minutes due to heavy traffic on the river.,make sense,make sense
+sample_t1.5,passengers shalik black,nonsense,nonsense
+sample_t1.0,"kripya dhyan dein. phulpara ghat, please board mv pankouri. pair vessel rajhans 10:50 alongside 17:35 18:00 children heavy ridden 25 teenmohana 08:40 ticket bulbuli teenmohana bottle 17:10 15:30 wear engine 40 today the 09:20 ferry to rajhans",nonsense,nonsense
+sample_t1.5,a green 07:00 18:10 5 this 12:40 12:30 from 16:10 kripya 08:30 jacket 17:15 15:20 not two-wheelers shawl alongside 14:15 moving 18:45 19:05 14:00 bicycles 11:45 phone 20 moving 17:45 rope open students shed 07:50 brown concession 16:05 your a,nonsense,nonsense
+top_p0.9,the 18:30 ferry to shimulbari ghat is delayed by 25 minutes due to a late arrival.,make sense,make sense
+greedy,the 18:30 ferry to rajhans ghat is delayed by 25 minutes due to heavy traffic on the river.,make sense,make sense
+sample_t1.0,the 18:30 ferry to ranibagan ghat is delayed by 15 minutes due to heavy traffic on the river.,make sense,make sense
+greedy,the 18:30 ferry to rajhans ghat is delayed by 25 minutes due to heavy traffic on the river.,make sense,make sense
+sample_t0.5,a green cap was found on mv doyel. please collect it from the ticket counter at shimulbari ghat.,make sense,make sense
+sample_t0.5,passengers for shimulbari ghat.,make sense,make sense
+top_p0.9,"a brown umbrella was found on mv kokil. please collect it from the ticket counter at kalachar ghat, please board mv bulbuli. please collect it from the ticket counter at shimulbari ghat.",make sense,make sense
+top_k5,the 18:30 ferry to shimulbari ghat.,make sense,make sense
+sample_t0.5,the 17:45 ferry to rajhans ghat is delayed by 10 minutes due to an engine check.,make sense,make sense
+sample_t0.5,the 20:35 ferry to shimulbari ghat is delayed by 5 minutes due to heavy traffic on the river.,make sense,make sense
+sample_t0.5,a green umbrella was found on mv machranga. please collect it from the ticket counter at rajhans ghat is delayed by 25 minutes due to heavy traffic on the river.,almost,almost
+sample_t1.0,please wear a due can 16:10 19:40 for keep 07:00 ticket at be jacket 13:15 off water.,nonsense,nonsense
+top_p0.9,the 08:15 ferry to teenmohana ghat is delayed by 15 minutes due to an engine check.,make sense,make sense
+top_k5,the 17:15 ferry to rajhans ghat.,make sense,make sense
+sample_t1.0,a green 13:05 18:10 5 this 12:40 12:30 from 16:10 kripya 08:30 jacket 17:15 15:20 not two-wheelers shawl alongside 14:15 moving 18:45 19:05 14:00 bicycles 11:45 phone 20 moving 17:45 rope open students shed 07:50 brown concession 16:05 your a,nonsense,nonsense
+sample_t1.0,the 10:15 ferry to rajhans ghat will leave from jetty 1.,make sense,make sense
+sample_t1.5,two-wheelers plastic 20:10 shimulbari leave 12:30 engine traffic chalegi 13:10 on 09:10 board leaves 08:15 13:00 12:40 emergency passengers coming carry 20:35 two-wheelers chalegi crew 07:50 ranibagan two-wheelers 12:10 by is 09:10 let due 17:00 collect 08:10 wear emergency blue,almost,almost
+sample_t0.5,the 17:00 ferry to rajhans ghat is delayed by 5 minutes due to fog.,make sense,make sense
+top_k5,the 17:15 ferry to shimulbari ghat is delayed by 25 minutes due to an engine check.,make sense,make sense
+top_p0.9,the 13:05 found 10:40 luggage 15 13:45 15:40 08:15 of 12:20 17:00 switch rajhans 19:50 18:45 board 16:40 engine dein from jacket snacks follow box bottle 06:10 jacket emergency glasses 10:10 gangway 11:40 15:40 10:05 17:45 get 16:05 12:40 07:00,almost,almost
+sample_t1.0,a black 08:45 20:15 ferry to shimulbari ghat is delayed by 40 minutes due to a late arrival. ghat this 5 20 collect 18:00 id from jacket minutes water it concession coming 06:15 minutes id keep 10:50 jute 12:15,almost,almost
+greedy,the 18:30 ferry to rajhans ghat is delayed by 25 minutes due to heavy traffic on the river.,make sense,make sense
+sample_t1.0,passengers for rajhans ghat is delayed by 5 minutes due to heavy traffic on the river.,make sense,make sense
+sample_t0.5,the 07:05 ferry to rajhans ghat is delayed by 25 minutes due to a late arrival.,make sense,make sense
+top_k5,"the 09:00 ferry to rajhans ghat, please board mv machranga. please collect it from the ticket counter at rajhans ghat is delayed by 15 minutes due to an engine check.",make sense,make sense
+top_k5,kripya dhyan dein. kalachar ghat.,make sense,make sense
+greedy,the 18:30 ferry to rajhans ghat is delayed by 25 minutes due to heavy traffic on the river.,make sense,make sense
+sample_t1.5,the 10:10 water 06:40 do 10:30 19:40 19:45 be 06:00 5 ghat 19:30 box 13:00 dighirpar vessel be 12:10 16:15 please 30 their 08:30 5 life 09:20 yellow phulpara 16:05 engines 17:45 14:40 this 09:20 collect 15:30 low 09:30 06:20,nonsense,nonsense
+top_k5,"a blue school bag was found on mv bulbuli. please collect it from the ticket counter at rajhans ghat, please board mv kanakchampa. please collect it from the ticket counter at shimulbari ghat.",make sense,make sense
+sample_t1.0,the 19:40 please 14:15 last jetty 10:10 17:15 13:05 board 13:15 mv 1 box check 14:40 08:30 please 16:50 jaane by phone 17:40 your 17:40 20:10 do delayed 15:45 throw dighirpar instructions card bulbuli departure 15:45 07:05 delayed hold shawl,nonsense,nonsense
+sample_t1.0,a black cap was school white lunch 18:10 clear 06:45 dein two-wheelers jetty 08:30 18:20 pankouri counter 19:10 teenmohana card 18:10 15:10 19:05 with ranibagan 18:20 be waiting 5 17:30 red green 15:10 14:00,nonsense,nonsense
+sample_t1.0,a white pair of glasses was luggage with life an vessel 15 engines,nonsense,nonsense
+sample_t1.5,a grey adult's 13:30 chalegi 15:20 ki 10:30 notebook 3 10 3 15:00 it not 19:45 tea 07:50 engines not 14:45 wali emergency 06:30 18:30 gangway 17:30 15:20 passes 17:35 machranga 19:05 3 get 11:40 mv before 12:15 shawl dein,nonsense,nonsense
+sample_t0.5,the 12:45 ferry to phulpara ghat.,make sense,make sense
+top_p0.9,a green phone cover was found on mv kokil. please collect it from the ticket counter at rajhans ghat.,make sense,make sense
+top_p0.9,the 13:30 ferry to teenmohana ghat is delayed by 40 minutes due to low water.,make sense,make sense
+sample_t1.0,the 18:30 ferry to rajhans ghat jaane wali 15:00 an 19:40 fog glasses 15:20 17:00 16:05 rope 09:40 15:20 08:45 board off 10:50 40 fog 17:40 sold cover 10:10 08:40 was 15:10 08:10 13:10 20:15 due it 11:00 green jaane,almost,almost
+top_p0.9,the 10:00 ferry to kalachar ghat is delayed by 15 minutes due to low water.,make sense,make sense
+top_k5,a green cap was found on mv doyel. please collect it from the ticket counter at shimulbari ghat.,make sense,make sense
+sample_t0.5,a grey lunch bag was found on mv pankouri. please collect it from the ticket counter at shimulbari ghat is delayed by 15 minutes due to an engine check.,almost,almost
+top_p0.9,a white pair of glasses was found on mv bulbuli. please collect it from the ticket counter at shimulbari ghat jaane wali 07:05 16:30 06:40 16:05 emergency black 08:40 06:20 due dhyan 17:30 06:00 06:30 emergency engine blue before,almost,almost
+sample_t0.5,the 11:00 ferry to phulpara ghat.,make sense,make sense
+top_k5,passengers for kalachar ghat.,make sense,make sense
+greedy,the 18:30 ferry to rajhans ghat is delayed by 25 minutes due to heavy traffic on the river.,make sense,make sense
+greedy,the 18:30 ferry to rajhans ghat is delayed by 25 minutes due to heavy traffic on the river.,make sense,make sense
+sample_t0.5,the 17:15 ferry to shimulbari ghat is delayed by 25 minutes due to low water.,make sense,make sense
+top_p0.9,the 11:40 ferry to rajhans ghat.,make sense,make sense
+greedy,the 18:30 ferry to rajhans ghat is delayed by 25 minutes due to heavy traffic on the river.,make sense,make sense
