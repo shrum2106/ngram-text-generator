@@ -85,6 +85,14 @@ The reviewer will check:
 5. `FINDINGS.md` answers Q1 to Q6 with numbers that match your CSV files. Q4 quotes a real "impossible" line from your samples.
 6. `extra_experiment.py` and `results/extra/` exist, and Q5 reports the hallucination rate and copy rate from them.
 
+
+## Live Demo
+
+Try the deployed N-Gram Text Generator here:
+
+[Open N-Gram Text Generator](https://ngram-text-generator-hdyaqb78czbqnnvgaoyu6y.streamlit.app/)
+
+
 ## Self-check before you submit
 
 - Do all 25 tests pass in GitHub Actions, without any change to the files in `tests/`?
